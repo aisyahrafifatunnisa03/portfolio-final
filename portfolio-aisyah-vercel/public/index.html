@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aisyah Rafifatunnisa</title>
+<meta name="description" content="Portfolio of Aisyah Rafifatunnisa, management graduate focused on business operations and finance."><meta name="claude:search" content="A modern corporate personal portfolio website for a management graduate focused on business operations with a finance background. Visitors see a dark navy hero with a profile photo, recruiter highlights, an expandable accordion of work and organizational experience where each role opens to show duties, photos and certificates, business analyst project case studies with links and files, education, certification, skills and contact. Clean sans-serif type, navy and royal blue, subtle motion. Also called an online CV, resume website or personal branding site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<style>
+/* Plan: modern corporate. Dark navy hero, white body, royal-blue accent, one sans family (Plus Jakarta Sans) in many weights, soft motion. */
+:root{--bg:#FFFFFF;--soft:#F4F6FA;--ink:#0B1A30;--muted:#5D6A7E;--line:#E2E7EF;--accent:#2F64E0;--tint:#EAF0FD;--hero:#0A1A33;--font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A121F;--soft:#0F1A2B;--ink:#E8EDF5;--muted:#97A4B8;--line:#1E2B40;--accent:#7FA4FF;--tint:#16254A;--hero:#060D18;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A121F;--soft:#0F1A2B;--ink:#E8EDF5;--muted:#97A4B8;--line:#1E2B40;--accent:#7FA4FF;--tint:#16254A;--hero:#060D18;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.7 var(--font);-webkit-font-smoothing:antialiased}
+h1,h2,h3{text-wrap:balance;margin:0}a{color:var(--accent)}img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 11.5px/1 var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h2{font:800 clamp(30px,4vw,42px)/1.12 var(--font);letter-spacing:-.025em;margin-top:14px}
+section{padding:100px 0}.alt{background:var(--soft)}
+.rv{transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .8s}.rv.pre{transform:translateY(28px);opacity:.25}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav.top{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.top.solid{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-color:var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;font-size:15px;letter-spacing:-.01em}
+nav.top.solid .brand{color:var(--ink)}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font:800 13px var(--font);font-style:normal}
+nav.top ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav.top ul a{display:block;padding:8px 14px;border-radius:999px;color:rgba(255,255,255,.75);text-decoration:none;font-size:13.5px;font-weight:600;transition:background .2s,color .2s}
+nav.top ul a:hover{background:rgba(255,255,255,.1);color:#fff}
+nav.top.solid ul a{color:var(--muted)}nav.top.solid ul a:hover{background:var(--tint);color:var(--accent)}
+@media (max-width:880px){nav.top ul{display:none}}
+</style>
+<nav class="top" id="nav"><div class="wrap">
+  <a class="brand" href="#top"><i>AR</i>Aisyah Rafifatunnisa</a>
+  <ul><li><a href="#highlights">Highlights</a></li><li><a href="#competencies">Why me</a></li><li><a href="#experience">Experience</a></li><li id="navProjects" hidden><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:var(--hero);color:#fff;padding:150px 0 110px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.3fr .9fr;gap:64px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:13px;font-weight:600;color:rgba(255,255,255,.85);background:rgba(255,255,255,.04)}
+.pill b{width:8px;height:8px;border-radius:50%;background:#3DDC97;box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+.hero h1{font:800 clamp(44px,6.4vw,78px)/1.02 var(--font);letter-spacing:-.04em;margin:26px 0 16px}
+.hero h1 span{background:linear-gradient(90deg,#9DB8FF,#5B8CFF 60%,#B6C8FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .head{font-size:16px;font-weight:600;color:rgba(255,255,255,.8);margin-bottom:20px}
+.hero p.lead{color:rgba(255,255,255,.66);font-size:16.5px;max-width:56ch;margin:0 0 34px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:12px;font:700 14px var(--font);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.pri{background:var(--accent);color:#fff;box-shadow:0 12px 30px -12px rgba(47,100,224,.8)}
+.btn.ghost{border-color:rgba(255,255,255,.25);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}.d4{animation-delay:.32s}.d5{animation-delay:.42s}
+@keyframes up{from{transform:translateY(22px);opacity:0}to{transform:none;opacity:1}}
+.portrait{position:relative;justify-self:end;width:100%;max-width:380px}
+.portrait::before{content:"";position:absolute;inset:-14px;border-radius:30px;background:conic-gradient(from 180deg,#2F64E0,#9DB8FF,#2F64E0);opacity:.32;filter:blur(20px);animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait .slot{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:#13284A;border:1px solid rgba(255,255,255,.15)}
+.portrait .slot img{width:100%;height:100%;object-fit:cover}
+.mono{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(160deg,#1E3F7A,#0B1A30);color:#fff;font:800 88px var(--font);letter-spacing:-.04em}
+.floatcard{position:absolute;left:-36px;bottom:34px;background:#fff;color:#0B1A30;border-radius:16px;padding:14px 18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.5);display:flex;gap:12px;align-items:center;animation:bob 7s ease-in-out infinite}
+.floatcard b{font:800 26px var(--font);letter-spacing:-.03em;color:#2F64E0}
+.floatcard span{font-size:12px;line-height:1.35;font-weight:600;color:#4A5568}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@media (max-width:900px){.hero{padding:120px 0 80px}.hero .wrap{grid-template-columns:1fr;gap:56px}.portrait{justify-self:start;max-width:320px}.floatcard{left:auto;right:-12px}}
+</style>
+<header class="hero" id="top">
+  <canvas id="bgc" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="pill in"><b></b><span data-edit="pill">Open to Management Trainee programs · Willing to relocate</span></div>
+      <h1 class="in d1">Aisyah<br><span>Rafifatunnisa</span></h1>
+      <div class="head in d2" data-edit="headline">Management Graduate · Business Operations · Finance</div>
+      <p class="lead in d3" data-edit="lead">Management graduate from Universitas Andalas who has run day-to-day business operations: leading an outlet team, controlling inventory, calculating COGS for pricing and reporting cash flow to the owner. A Finance concentration and a BNSP certification in Business Intelligence let me back every operational decision with numbers.</p>
+      <div class="btns in d4">
+        <a class="btn pri" href="#experience">View experience →</a>
+        <a class="btn ghost" id="cvBtn" href="#">Download CV (PDF)</a>
+      </div>
+    </div>
+    <div class="portrait in d5">
+      <div class="slot" data-key="portrait" data-kind="photo" data-label="Profile photo (formal)" data-fallback="1"><div class="mono">AR</div></div>
+      <div class="floatcard"><b data-edit="fc-b">3.73</b><span data-edit="fc-s">GPA · Universitas Andalas</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.ticker{background:var(--tint);color:var(--accent);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:700;font-size:14px;letter-spacing:.02em}
+.ticker .track{display:inline-flex;gap:40px;animation:mq 70s linear infinite;padding-left:40px}
+.ticker span::after{content:"◆";margin-left:40px;opacity:.5;font-size:9px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-hidden="true"><div class="track">
+  <span>Business Operations</span><span>Inventory Management</span><span>Team Leadership</span><span>COGS Calculation</span><span>Financial Reporting</span><span>Budgeting</span><span>Power BI</span><span>Microsoft Excel</span><span>SPSS</span>
+  <span>Business Operations</span><span>Inventory Management</span><span>Team Leadership</span><span>COGS Calculation</span><span>Financial Reporting</span><span>Budgeting</span><span>Power BI</span><span>Microsoft Excel</span><span>SPSS</span>
+</div></div>
+
+<style>
+.hl-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.hl-head p{color:var(--muted);max-width:44ch;margin:0}
+.hl{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.hl article{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.hl article:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(11,26,48,.35);border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.hl .ic{width:44px;height:44px;border-radius:12px;background:var(--tint);color:var(--accent);display:grid;place-items:center;margin-bottom:18px}
+.hl b{display:block;font:800 36px/1 var(--font);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.hl h3{font:700 14px/1.4 var(--font);margin:10px 0 6px}
+.hl p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.6}
+@media (max-width:920px){.hl{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.hl{grid-template-columns:1fr}}
+</style>
+<section class="alt" id="highlights"><div class="wrap">
+  <div class="hl-head rv">
+    <div><div class="eyebrow">At a glance</div><h2>Key highlights</h2></div>
+      </div>
+  <div class="hl">
+    <article class="rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div><b>7 roles</b><h3>Work experience since 2023</h3><p>Business operations, government public relations and film production, alongside full-time study.</p></article>
+    <article class="rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c2.6-.4 5.5 1.3 5.5 4.8"/></svg></div><b>4</b><h3>Employees led as Outlet Manager</h3><p>Ran daily operations, shift schedules, stock and monthly financial reports.</p></article>
+    <article class="rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></div><b>BNSP</b><h3>Certified BI Analyst</h3><p>National certification in data validation, integration and Power BI dashboards, valid to 2029.</p></article>
+    <article class="rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div><b>2</b><h3>Team awards</h3><p>ACFFest 2026 West Regional winner (KPK) and Top-Selling UMKM at Karya Nyata Festival Vol. 2.</p></article>
+  </div>
+</div></section>
+
+<style>
+.cp{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.cp article{border-top:3px solid var(--accent);padding:26px 4px 0}
+.cp .n{font:800 13px var(--font);color:var(--accent);letter-spacing:.1em}
+.cp h3{font:800 21px/1.3 var(--font);letter-spacing:-.02em;margin:8px 0 10px}
+.cp p{margin:0 0 14px;color:var(--muted);font-size:14.5px}
+.cp ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14px}
+.cp li{padding-left:22px;position:relative}
+.cp li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+@media (max-width:860px){.cp{grid-template-columns:1fr}}
+</style>
+<section id="competencies"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Why me</div><h2>What I bring to a Management Trainee program</h2></div>
+  <div class="cp">
+    <article class="rv"><div class="n">01</div><h3>Leadership &amp; ownership</h3><p>I have been responsible for people, plans and results, not only tasks.</p><ul><li>Led an outlet team of four as Outlet Manager</li><li>Program Director at Komune Film, securing funding for productions</li><li>Secretary-Treasurer in two student organizations</li></ul></article>
+    <article class="rv"><div class="n">02</div><h3>Analytical &amp; financial thinking</h3><p>I use numbers to support business decisions.</p><ul><li>Calculated COGS (HPP) to set prices</li><li>Prepared monthly cash-flow reports and division budgets (LPJ)</li><li>BNSP-certified BI Analyst; thesis analyzed in SPSS</li></ul></article>
+    <article class="rv"><div class="n">03</div><h3>Adaptability &amp; fast learning</h3><p>I have worked in very different environments while studying full time.</p><ul><li>Seven roles across F&amp;B, government and film since 2023</li><li>Graduated with a 3.73 GPA alongside part-time work</li><li>Two team awards: ACFFest 2026 and Top-Selling UMKM</li></ul></article>
+  </div>
+</div></section>
+
+<style>
+.exp-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.exp-head p{color:var(--muted);max-width:42ch;margin:0}
+.acc{display:grid;gap:12px}
+.item{border:1px solid var(--line);border-radius:18px;background:var(--bg);transition:border-color .3s,box-shadow .3s}
+.item.open{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 22px 44px -28px rgba(11,26,48,.35)}
+.item>.hd{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:52px 1fr auto 36px;gap:18px;align-items:center;padding:20px 22px;border-radius:18px}
+.item>.hd:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.logo{width:52px;height:52px;border-radius:14px;background:var(--tint);color:var(--accent);display:grid;place-items:center;font:800 15px var(--font);letter-spacing:-.02em}
+.item h3{font:700 17px/1.3 var(--font);letter-spacing:-.01em}
+.item .co{font-size:14px;color:var(--muted);margin-top:2px}
+.item .dt{font-size:13px;font-weight:600;color:var(--muted);text-align:right;white-space:nowrap}.item .dt small{display:block;font-size:12px;font-weight:500;opacity:.8}
+.item .tag{display:inline-block;margin-left:8px;font:700 10.5px var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--tint);padding:3px 8px;border-radius:999px;vertical-align:2px}
+.chev{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .35s,background .3s,color .3s}
+.item.open .chev{transform:rotate(180deg);background:var(--accent);color:#fff;border-color:var(--accent)}
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.item.open .panel{grid-template-rows:1fr}
+.panel>div{overflow:hidden}
+.inner{padding:4px 22px 26px 92px}
+.inner ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.inner li{position:relative;padding-left:24px;max-width:72ch}
+.inner li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;border:2px solid var(--accent)}
+.media{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.media .slot{aspect-ratio:4/3;background:var(--soft);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}
+.media .slot img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .5s}
+.media .slot img:hover{transform:scale(1.05)}
+.doc{display:flex;flex-direction:column;justify-content:center;gap:6px;height:100%;padding:18px;text-decoration:none;color:var(--ink);font-weight:700;font-size:13px}
+.doc::before{content:"PDF";font:800 10px var(--font);letter-spacing:.16em;color:var(--accent)}
+.sub{margin:64px 0 24px}
+@media (max-width:760px){.item>.hd{grid-template-columns:44px 1fr 32px;gap:14px;padding:16px}.logo{width:44px;height:44px}.item .dt{grid-column:2;grid-row:2;text-align:left}.chev{grid-column:3;grid-row:1/3;width:32px;height:32px}.inner{padding:0 16px 22px}.media{grid-template-columns:1fr 1fr}}
+</style>
+<section id="experience"><div class="wrap">
+  <div class="exp-head rv">
+    <div><div class="eyebrow">Career</div><h2>Business operations experience</h2></div>
+    <p>Click a role to see my responsibilities, photos and certificates.</p>
+  </div>
+  <div class="acc" id="acc-business">
+    <div data-id="faghaz" class="item open rv"><div class="hd" role="button" tabindex="0" aria-expanded="true"><span class="logo">FF</span><span><h3><span class="rt">Outlet Manager</span> <span class="tag">Leadership</span></h3><div class="co">Faghaz Food</div></span><span class="dt">Mar 2024 – Jun 2024<small>4 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Led daily operations of an outlet generating approx. IDR 15 million in monthly revenue, with a team of four employees.</li><li>Scheduled shifts and covered shifts when staff were unavailable to keep the outlet fully operational.</li><li>Managed inventory by ordering raw materials and monitoring stock to meet operational needs.</li><li>Recorded monthly cash inflows and outflows and prepared the outlet's financial reports for the owner.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="faghaz-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="faghaz-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="faghaz-cert" data-kind="cert" data-label="Certificate" hidden></div></div>
+      </div></div></div></div>
+    <div data-id="auih-am" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">A+</span><span><h3><span class="rt">Assistant Manager</span> <span class="tag">Award</span></h3><div class="co">AUIH+</div></span><span class="dt">Nov 2023 – Feb 2024<small>4 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Calculated cost of goods sold (COGS/HPP) to support pricing and cost monitoring.</li><li>Researched bazaar opportunities and managed social media to support sales and promotion.</li><li>Contributed to the business winning the Top-Selling UMKM title at Karya Nyata Festival Vol. 2, a BUMN event.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="auih-am-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="auih-am-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="auih-am-cert" data-kind="cert" data-label="Award certificate" hidden></div></div>
+      </div></div></div></div>
+    <div data-id="auih-b" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">A+</span><span><h3><span class="rt">Barista</span></h3><div class="co">AUIH+</div></span><span class="dt">Jun 2023 – Oct 2023<small>5 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Handled sales transactions and recorded daily sales to support transaction monitoring and reporting.</li><li>Monitored raw material inventory to maintain stock availability and support daily operations.</li><li>Managed approximately 100 orders per day while providing customer service and collaborating with the team.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="auih-b-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="auih-b-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="auih-b-cert" data-kind="cert" data-label="Certificate" hidden></div></div>
+      </div></div></div></div>
+    <div data-id="ktt" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">KTT</span><span><h3><span class="rt">Kitchen Crew</span></h3><div class="co">PT Kita Terbang Tinggi</div></span><span class="dt">Sep 2024 – May 2026<small>1 yr 9 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Recorded stock every day and made sure raw materials were available for daily operations.</li><li>Prepared more than 150 orders per day while keeping work quality, even during busy hours.</li><li>Worked closely with team members to keep the kitchen workflow smooth and efficient.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="ktt-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="ktt-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="ktt-cert" data-kind="cert" data-label="Certificate" hidden></div></div>
+      </div></div></div></div>
+  </div>
+
+  <div class="exp-head sub rv">
+    <div><div class="eyebrow">Beyond business operations</div><h2>Other experience</h2></div>
+  </div>
+  <div class="acc" id="acc-other">
+    <div data-id="komune-pd" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">KF</span><span><h3><span class="rt">Program Director</span> <span class="tag">Current</span></h3><div class="co">Komune Film</div></span><span class="dt">Aug 2026 – Present<small>5 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Designed community programs to support the development of members' interests and talents.</li><li>Sought funding and managed the planning of community film productions.</li><li>Led programs that helped members build skills and understand professional film workflows, together with other divisions.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="komune-pm-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="komune-pm-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="komune-pm-cert" data-kind="cert" data-label="Certificate" hidden></div></div>
+      </div></div></div></div>
+    <div data-id="komune-tc" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">KF</span><span><h3><span class="rt">Talent Coordinator</span> <span class="tag">Award</span></h3><div class="co">Komune Film</div></span><span class="dt">Sep 2026 – Oct 2026<small>2 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Served as the point of contact between the production team and talent, ensuring clear communication.</li><li>Managed and communicated production schedules to keep all parties aligned and prepared.</li><li>Contributed to the team's recognition as West Regional winner at the Anti-Corruption Film Festival (ACFFest) 2026, organized by the Corruption Eradication Commission (KPK).</li></ul>
+        <div class="media" hidden><div class="slot" data-key="komune-tc-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="komune-tc-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="komune-tc-cert" data-kind="cert" data-label="Award certificate" hidden></div></div>
+      </div></div></div></div>
+    <div data-id="dprd" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">DPRD</span><span><h3><span class="rt">Public Relations Communications Intern</span></h3><div class="co">Sekretariat DPRD Provinsi Sumatera Barat</div></span><span class="dt">Jul 2024 – Aug 2024<small>2 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Documented council meetings and activities through photography, and helped edit publication materials for the official DPRD Instagram account.</li><li>Supported the preparation of documents and administrative materials for the PR Division's daily activities.</li><li>Authored an internship report evaluating an attendance application for non-ASN employees as a regional innovation.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="dprd-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="dprd-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="dprd-cert" data-kind="cert" data-label="Internship certificate" hidden></div></div>
+      </div></div></div></div>
+  </div>
+
+  <div class="exp-head sub rv">
+    <div><div class="eyebrow">Leadership on campus</div><h2>Organizational experience</h2></div>
+  </div>
+  <div class="acc" id="acc-org">
+    <div data-id="ukm" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">AS</span><span><h3><span class="rt">Secretary-Treasurer, Photography Division</span></h3><div class="co">UKM Andalas Sinematografi</div></span><span class="dt">Oct 2023 – Dec 2024<small>1 yr 3 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Developed activity timelines, managed the division's budget and prepared accountability reports (LPJ) so activities and spending matched the approved plan.</li><li>Coordinated routine meetings and coaching sessions, ensuring work outputs met the division's standards.</li><li>Compiled a photo catalog showcasing the division's work for the period.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="ukm-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="ukm-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="ukm-cert" data-kind="cert" data-label="Certificate" hidden></div></div>
+      </div></div></div></div>
+
+    <div data-id="lkmm" class="item rv"><div class="hd" role="button" tabindex="0" aria-expanded="false"><span class="logo">LK</span><span><h3><span class="rt">Secretary-Treasurer, Medical &amp; Logistics Division</span></h3><div class="co">LKMM TD FEB Universitas Andalas 2023</div></span><span class="dt">Jul 2023 – Nov 2023<small>5 mos</small></span><span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      <div class="panel"><div><div class="inner">
+        <ul><li>Planned and monitored meal and medical supply needs for an event with approximately 700 participants.</li><li>Managed the division's budget, maintained expenditure records and monitored spending against allocated funds.</li><li>Organized meal distribution for participants and committee members according to the event schedule.</li></ul>
+        <div class="media" hidden><div class="slot" data-key="lkmm-1" data-kind="photo" data-label="Photo 1" hidden></div><div class="slot" data-key="lkmm-2" data-kind="photo" data-label="Photo 2" hidden></div><div class="slot" data-key="lkmm-cert" data-kind="cert" data-label="Certificate" hidden></div></div>
+      </div></div></div></div>
+  </div>
+  <form class="pform" id="xform" novalidate style="margin-top:40px">
+    <h3>Tambah pengalaman</h3>
+    <label for="xSection">Bagian<select id="xSection"><option value="business">Business operations experience</option><option value="other">Other experience</option><option value="org">Organizational experience</option></select></label>
+    <label for="xTag">Label kecil (opsional)<input id="xTag" maxlength="30" placeholder="Current / Award / Leadership"></label>
+    <label for="xRole">Posisi *<input id="xRole" maxlength="100" placeholder="mis. Finance Intern"></label>
+    <label for="xCompany">Perusahaan / organisasi *<input id="xCompany" maxlength="100" placeholder="mis. PT Bank Nagari"></label>
+    <label for="xPeriod">Periode<input id="xPeriod" maxlength="40" placeholder="Jan 2027 – Present"></label>
+    <label for="xDur">Lama<input id="xDur" maxlength="20" placeholder="3 mos"></label>
+    <label class="full" for="xBullets">Tugas &amp; pencapaian (satu per baris)<textarea id="xBullets" maxlength="2000" placeholder="Menyusun laporan keuangan bulanan&#10;Memimpin tim 5 orang"></textarea></label>
+    <div class="row"><button class="btn pri" type="submit">Simpan pengalaman</button><span class="msg" id="xMsg" role="status"></span></div>
+  </form>
+
+</div></section>
+
+<style>
+.pj-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.pj-head p{color:var(--muted);max-width:44ch;margin:0}
+.pj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:40px}
+.pj-grid:empty{display:none}
+.pj{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.pj:hover{transform:translateY(-5px);box-shadow:0 24px 40px -26px rgba(11,26,48,.4)}
+.pj h3{font:700 19px/1.3 var(--font);letter-spacing:-.01em}
+.pj p{margin:0;color:var(--muted);font-size:14.5px}
+.tools{display:flex;flex-wrap:wrap;gap:6px}
+.tools span{font:700 11px var(--font);color:var(--accent);background:var(--tint);padding:4px 10px;border-radius:999px}
+.pj .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.pj .acts a{font:700 13px var(--font);text-decoration:none;color:var(--accent);padding:8px 14px;border:1px solid var(--line);border-radius:10px}
+.pj .acts a:hover{background:var(--tint)}
+.pj-empty{margin-top:40px;padding:40px;border:1.5px dashed var(--line);border-radius:18px;color:var(--muted);display:flex;gap:18px;align-items:center}
+.pj-empty i{flex:none;width:48px;height:48px;border-radius:14px;background:var(--tint);color:var(--accent);display:grid;place-items:center;font-style:normal}
+.del{align-self:flex-start;background:none;border:0;color:#C0392B;font:700 12px var(--font);cursor:pointer;padding:0}
+.pform{display:none;margin-top:24px;background:var(--bg);border:1px solid var(--accent);border-radius:18px;padding:28px;gap:16px;grid-template-columns:1fr 1fr}
+body.editing .pform{display:grid}
+.pform h3{grid-column:1/-1;font:700 20px var(--font)}
+.pform label{display:grid;gap:6px;font:700 12.5px var(--font);color:var(--muted)}
+.pform .full{grid-column:1/-1}
+.pform input,.pform textarea{font:15px var(--font);padding:11px 13px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:10px}
+.pform textarea{min-height:90px;resize:vertical}
+.pform .row{grid-column:1/-1;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.pform .msg{font-size:13px;color:var(--muted)}
+@media (max-width:700px){.pform{grid-template-columns:1fr}}
+</style>
+<section class="alt" id="projects" hidden><div class="wrap">
+  <div class="pj-head rv">
+    <div><div class="eyebrow">Business analysis</div><h2>Projects &amp; case studies</h2></div>
+    <p>Dashboards, financial analyses and data projects, with links and working files.</p>
+  </div>
+  <div class="pj-grid" id="pjGrid"></div>
+  <div class="pj-empty rv" id="pjEmpty"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></i><span>Business analyst case studies, including Power BI dashboards and Excel models, will be published here.</span></div>
+  <form class="pform" id="pform" novalidate>
+    <h3>Tambah proyek</h3>
+    <label class="full" for="pTitle">Judul proyek *<input id="pTitle" required maxlength="120" placeholder="mis. Sales Performance Dashboard"></label>
+    <label class="full" for="pDesc">Deskripsi singkat<textarea id="pDesc" maxlength="600" placeholder="Masalah, data yang dipakai, dan insight utama"></textarea></label>
+    <label for="pTools">Tools (pisahkan dengan koma)<input id="pTools" maxlength="120" placeholder="Power BI, Excel, SPSS"></label>
+    <label for="pLink">Link (https://…)<input id="pLink" type="url" maxlength="500" placeholder="https://drive.google.com/…"></label>
+    <label class="full" for="pFile">File (Excel, CSV, PDF, atau gambar · maks 4,4 MB)<input id="pFile" type="file" accept=".xlsx,.xls,.csv,.pdf,image/*"></label>
+    <div class="row"><button class="btn pri" type="submit">Simpan proyek</button><span class="msg" id="pMsg" role="status"></span></div>
+  </form>
+</div></section>
+
+<style>
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:30px}
+.card .lb{display:flex;align-items:center;gap:14px}
+.card .co{font-size:13px;font-weight:700;color:var(--muted)}
+.card h3{font:800 22px/1.25 var(--font);letter-spacing:-.02em;margin:14px 0 6px}
+.card .dt{font-size:13.5px;color:var(--muted);font-weight:600}
+.card p{margin:14px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.card .media{grid-template-columns:1fr 1fr}
+.school{margin-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 24px;border:1px solid var(--line);border-radius:14px;font-size:14.5px}
+.school b{font-weight:700}.school span{color:var(--muted);font-weight:600}
+@media (max-width:820px){.edu-grid{grid-template-columns:1fr}}
+</style>
+<section id="education"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Credentials</div><h2>Education &amp; certification</h2></div>
+  <div class="edu-grid" id="edu-grid">
+    <article class="card rv" data-fixed="1">
+      <div class="lb"><span class="logo">UA</span><div class="co">Universitas Andalas · Education</div></div>
+      <h3>Bachelor of Management, Finance Concentration</h3>
+      <div class="dt">Aug 2022 – Aug 2026 · GPA 3.73 / 4.00</div>
+      <p><strong>Thesis:</strong> Market reaction to the Sharia Securities List (DES) announcement based on abnormal return and trading volume activity, for stocks added to and removed from the DES in 2024. Analyzed using SPSS.</p>
+      <div class="chips"><span>Financial Management</span><span>Financial Statement Analysis</span><span>Operations Management</span><span>Supply Chain Management</span><span>Strategic Management</span></div>
+      <div class="school"><b>SMA Negeri 1 Padang</b><span>2019 – 2022</span></div>
+      <div class="media" hidden><div class="slot" data-key="grad-1" data-kind="photo" data-label="Graduation photo" hidden></div><div class="slot" data-key="grad-cert" data-kind="cert" data-label="Diploma" hidden></div></div>
+    </article>
+    <article class="card rv" data-fixed="1">
+      <div class="lb"><span class="logo">BNSP</span><div class="co">Badan Nasional Sertifikasi Profesi</div></div>
+      <h3>Business Intelligence Analyst</h3>
+      <div class="dt">Valid Sep 2026 – Sep 2029</div>
+      <p>Competent in collecting, examining and validating data, defining data objects, constructing and integrating data, and creating business intelligence dashboards in Power BI to support decision-making.</p>
+      <div class="chips"><span>Data validation</span><span>Data integration</span><span>Power BI</span></div>
+      <div class="media" hidden><div class="slot" data-key="bnsp-cert" data-kind="cert" data-label="BNSP certificate" hidden></div><div class="slot" data-key="bnsp-1" data-kind="photo" data-label="Certification photo" hidden></div></div>
+    </article>
+  </div>
+
+  <form class="pform" id="cform" novalidate>
+    <h3>Tambah sertifikasi / pelatihan</h3>
+    <label for="cName">Nama sertifikasi *<input id="cName" maxlength="120" placeholder="mis. TOEFL ITP 550"></label>
+    <label for="cIssuer">Penerbit *<input id="cIssuer" maxlength="100" placeholder="mis. ETS"></label>
+    <label class="full" for="cDate">Tanggal / masa berlaku<input id="cDate" maxlength="60" placeholder="Valid Jan 2027 – Jan 2029"></label>
+    <label class="full" for="cDesc">Keterangan singkat<textarea id="cDesc" maxlength="500" placeholder="Kompetensi yang diuji atau skor"></textarea></label>
+    <div class="row"><button class="btn pri" type="submit">Simpan sertifikasi</button><span class="msg" id="cMsg" role="status"></span></div>
+  </form>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.sk>div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px}
+.sk h3{font:800 12px var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);transition:background .2s,color .2s,border-color .2s}
+.sk li:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:920px){.sk{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="alt" id="skills"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Capabilities</div><h2>Skills</h2></div>
+  <div class="sk">
+    <div class="rv" data-group="biz"><h3>Business Management</h3><ul><li>Business Operations</li><li>Inventory Management</li><li>Team &amp; Shift Management</li><li>Marketing Strategy</li></ul></div>
+    <div class="rv" data-group="fin"><h3>Finance &amp; Data</h3><ul><li>Financial Reporting</li><li>Budgeting</li><li>COGS Calculation</li><li>Financial Analysis</li><li>Investment Analysis</li><li>Business Intelligence</li><li>Data Analysis</li></ul></div>
+    <div class="rv" data-group="tools"><h3>Tools</h3><ul><li>Power BI</li><li>Microsoft Excel</li><li>SPSS</li><li>Microsoft Word</li><li>Microsoft PowerPoint</li></ul></div>
+    <div class="rv" data-group="soft"><h3>Soft skills</h3><ul><li>Leadership</li><li>Planning</li><li>Coordination</li><li>Problem Solving</li><li>Communication</li><li>Adaptability</li><li>Time Management</li><li>Indonesian (Native)</li><li>English (Conversational)</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--hero);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(47,100,224,.45),transparent 65%)}
+.contact .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.contact h2{color:#fff}.contact p{color:rgba(255,255,255,.65);max-width:44ch}
+.contact .eyebrow{color:#9DB8FF}
+.cl{display:grid;gap:12px}
+.ci{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;overflow-wrap:anywhere;transition:background .2s,transform .2s}
+a.ci:hover{background:rgba(255,255,255,.1);transform:translateX(4px)}
+.ci small{flex:none;width:80px;font:700 11px var(--font);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+footer{background:var(--hero);color:rgba(255,255,255,.5);font-size:13px;border-top:1px solid rgba(255,255,255,.08);padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:820px){.contact .wrap{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Contact</div><h2>Let's work together</h2><p data-edit="contact-p">Looking for a Management Trainee or entry-level role in business management, operations or finance. Open to onsite placement in any city.</p></div>
+  <div class="cl rv">
+    <a class="ci" href="mailto:aisyahrafifatunnisa03@gmail.com"><small>Email</small><span data-edit="email">aisyahrafifatunnisa03@gmail.com</span></a>
+    <div class="ci"><small>Phone</small><span data-edit="phone">(+62) 812 7605 9707</span></div>
+    <a class="ci" id="cvBtn2" href="#"><small>CV</small><span>Download CV (PDF) ↓</span></a>
+    <a class="ci" href="https://www.linkedin.com/in/aisyahrafifatunnisa"><small>LinkedIn</small><span data-edit="linkedin">linkedin.com/in/aisyahrafifatunnisa</span></a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Aisyah Rafifatunnisa</span><span>Finance · Business Intelligence · Operations</span></div></footer>
+
+<style>
+.slot .add{width:100%;height:100%;min-height:90px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:1.5px dashed var(--accent);border-radius:inherit;background:var(--tint);color:var(--ink);font:700 12.5px var(--font);cursor:pointer}
+.slot .add small{font-weight:500;color:var(--muted)}
+.slot .ctl{position:absolute;top:8px;right:8px;display:flex;gap:6px}
+.slot .ctl button{background:rgba(11,26,48,.85);color:#fff;border:0;border-radius:8px;font:700 11px var(--font);padding:6px 10px;cursor:pointer}
+.portrait .slot .add{position:absolute;inset:0;color:#fff;background:rgba(47,100,224,.25)}
+[hidden]{display:none!important}
+#toolbar{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+#toolbar[hidden],#pinModal[hidden]{display:none}
+.btn.tb2{background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
+#tbSave.hot{background:#1E9E62;color:#fff;border-color:#1E9E62}
+#pinModal{position:fixed;inset:0;z-index:50;background:rgba(6,13,24,.6);backdrop-filter:blur(4px);display:grid;place-items:center;padding:20px}
+.pinbox{background:var(--bg);color:var(--ink);border-radius:18px;padding:28px;width:min(360px,100%);display:grid;gap:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.pinbox h3{font:800 20px var(--font)}.pinbox p{margin:0;color:var(--muted);font-size:14px}
+.pinbox input{font:700 22px var(--font);letter-spacing:.4em;text-align:center;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink)}
+#pinMsg{font-size:13px;color:#C0392B;min-height:1em}
+.pinact{display:flex;gap:8px;justify-content:flex-end}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.admin{color:inherit;text-decoration:none;opacity:.55}.admin:hover{opacity:1}
+
+#editBar{display:none;position:fixed;left:50%;transform:translateX(-50%);top:82px;z-index:25;background:var(--accent);color:#fff;padding:10px 18px;border-radius:12px;font-size:13px;font-weight:600;max-width:calc(100% - 32px);text-align:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+body.editing #editBar{display:block}
+#lb{position:fixed;inset:0;z-index:40;background:rgba(6,13,24,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+#lb.open{display:flex}#lb img{max-height:90vh;max-width:100%;object-fit:contain;border-radius:12px}
+</style>
+<style>
+body.editing [data-edit]{outline:1.5px dashed color-mix(in srgb,var(--accent) 60%,transparent);outline-offset:3px;border-radius:4px;cursor:text}
+body.editing .hero [data-edit],body.editing .contact [data-edit]{outline-color:rgba(157,184,255,.75)}
+body.editing [data-edit]:focus{outline:2px solid var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
+body:not(.editing) .ibtn,body:not(.editing) .itools,body:not(.editing) .addsk{display:none}
+.itools{display:flex;gap:8px;margin-bottom:14px}
+.ibtn{font:700 11.5px var(--font);border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:8px;padding:5px 10px;cursor:pointer}
+.ibtn.danger{color:#C0392B}
+.item.isHidden{opacity:.5}
+.item.isHidden .hd::after{content:"Disembunyikan";position:absolute;right:70px;font:700 10px var(--font);color:#C0392B}
+.item .hd{position:relative}
+.sk li .ibtn{margin-left:6px;padding:0 6px;border:0;background:transparent;color:inherit}
+.addsk{width:100%;margin-top:10px;font:13px var(--font);padding:8px 10px;border:1px dashed var(--accent);border-radius:10px;background:var(--tint);color:var(--ink)}
+.pform select{font:15px var(--font);padding:11px 13px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:10px}
+.card .itools{margin:16px 0 0}
+#cvSlotWrap{width:170px!important}#cvSlotWrap .slot{aspect-ratio:auto;height:60px}#cvSlotWrap .add{min-height:0}#cvSlotWrap .doc{padding:8px 12px}
+</style>
+<div id="toolbar"><button class="btn pri" id="tbLock" type="button">Mode edit</button><button class="btn pri" id="tbEdit" type="button" hidden>Pratinjau</button><button class="btn tb2" id="tbSave" type="button" hidden>Tersimpan ✓</button><button class="btn tb2" id="tbCv" type="button" hidden>Ganti CV (PDF)</button></div>
+<div id="pinModal" hidden><form id="pinForm" class="pinbox" novalidate><h3 id="pinTitle">Masuk mode edit</h3><p id="pinHint">Masukkan PIN untuk mengedit portofolio.</p><label for="pinInput" class="sr">PIN</label><input id="pinInput" type="password" inputmode="numeric" pattern="[0-9]*" autocomplete="off" maxlength="6"><span id="pinMsg" role="status"></span><div class="pinact"><button type="button" class="btn tb2" id="pinCancel">Batal</button><button type="submit" class="btn pri">Lanjut</button></div></form></div>
+<div id="cvSlotWrap" class="media" hidden style="position:fixed;left:20px;bottom:20px;z-index:30;width:200px;grid-template-columns:1fr"><div class="slot" data-key="cv" data-kind="cert" data-label="CV PDF" hidden></div></div>
+<div id="editBar" role="status">Mode edit · klik teks bergaris untuk mengubah, kotak biru untuk unggah. Selesai? klik Simpan.</div>
+<div id="lb" role="dialog" aria-label="Photo preview"><img alt=""></div>
+<input type="file" id="picker" hidden>
+
+<script>
+/* ---------- nav, reveal, accordion, hero canvas ---------- */
+(function(){
+  var nav=document.getElementById('nav');
+  function onScroll(){nav.classList.toggle('solid',window.scrollY>40)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll('.rv').forEach(function(el,i){
+      if(el.getBoundingClientRect().top>window.innerHeight){el.classList.add('pre');el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)}
+    });
+  }
+
+  function tog(h){var it=h.parentElement,open=!it.classList.contains('open');it.classList.toggle('open',open);h.setAttribute('aria-expanded',String(open))}
+  document.addEventListener('click',function(e){var h=e.target.closest('.item>.hd');if(!h)return;if(e.target.closest('[contenteditable],.ibtn'))return;tog(h)});
+  document.addEventListener('keydown',function(e){var h=e.target;if(h.classList&&h.classList.contains('hd')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();tog(h)}});
+
+  var c=document.getElementById('bgc');if(!c||!c.getContext)return;
+  var ctx=c.getContext('2d'),pts=[],W,H,dpr=Math.min(window.devicePixelRatio||1,2);
+  function size(){W=c.offsetWidth;H=c.offsetHeight;c.width=W*dpr;c.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    pts=[];var n=Math.round(W*H/28000);for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.16,vy:(Math.random()-.5)*.16})}
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){var p=pts[i];
+      if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+      ctx.fillStyle='rgba(157,184,255,.55)';ctx.beginPath();ctx.arc(p.x,p.y,1.4,0,6.3);ctx.fill();
+      for(var j=i+1;j<pts.length;j++){var q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=dx*dx+dy*dy;
+        if(d<12000){ctx.strokeStyle='rgba(91,140,255,'+(0.22*(1-d/12000))+')';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}}
+    }
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  size();draw();window.addEventListener('resize',function(){size();if(reduce)draw()});
+})();
+
+/* ---------- site data, PIN editor, export ---------- */
+(function(){
+  var D={};
+  function norm(){D.text=D.text||{};D.hidden=D.hidden||[];D.skills=D.skills||{};D.exps=D.exps||[];D.certs=D.certs||[];D.projects=D.projects||[];D.media=D.media||{}}
+  norm();
+  var S={edit:false,unlocked:false,dirty:false,pickKey:null,token:null,trash:[],saving:false};
+  try{S.token=sessionStorage.getItem('pf-token')}catch(e){}
+  function $(s){return document.querySelector(s)}
+  function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+  function isHttps(u){return typeof u==='string'&&/^https:\/\/[^\s]+$/i.test(u)}
+  function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
+  function isImg(f){return !!(f&&/^image\//.test(f.type||''))}
+  function fileUrl(f){return f&&f.id&&/^[0-9a-f-]{36}$/.test(f.id)?'/api/file?id='+f.id+'&name='+encodeURIComponent(f.name||'file'):''}
+  function setLink(a,f){a.href=fileUrl(f);a.target='_blank';a.rel='noopener'}
+
+  /* lightbox */
+  var lb=$('#lb');
+  function openLb(src,alt){var i=lb.querySelector('img');i.src=src;i.alt=alt||'';lb.classList.add('open')}
+  lb.addEventListener('click',function(){lb.classList.remove('open')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
+
+  function setBar(t){$('#editBar').textContent=t}
+  var DEFAULT_BAR='Mode edit · klik teks bergaris untuk mengubah, kotak biru untuk unggah. Selesai? klik Simpan.';
+  function flash(t){setBar(t);clearTimeout(flash.t);flash.t=setTimeout(function(){setBar(DEFAULT_BAR)},1800)}
+  function changed(msg){S.dirty=true;$('#tbSave').classList.add('hot');$('#tbSave').textContent='Simpan perubahan';flash(msg||'Belum disimpan · klik Simpan perubahan')}
+  function trash(f){if(f&&f.id)S.trash.push(f.id)}
+
+  /* ---------- media slots ---------- */
+  function renderMedia(){
+    $$('.slot').forEach(function(s){
+      var k=s.dataset.key,m=D.media[k],label=s.dataset.label;
+      s.textContent='';
+      if(m&&m.id){
+        if(isImg(m)){
+          var img=el('img');img.src=fileUrl(m);img.alt=label;img.loading='lazy';
+          img.addEventListener('click',function(){if(!S.edit)openLb(fileUrl(m),label)});s.appendChild(img);
+        }else{var a=el('a','doc','View '+label.toLowerCase());setLink(a,m);s.appendChild(a)}
+        if(S.edit){var c=el('div','ctl'),r=el('button',null,'Ganti'),d=el('button',null,'Hapus');r.type=d.type='button';
+          r.onclick=function(){pick(k,s.dataset.kind)};d.onclick=function(){if(d.dataset.armed!=='1'){d.dataset.armed='1';d.textContent='Yakin?';setTimeout(function(){d.dataset.armed='';d.textContent='Hapus'},3000);return}trash(D.media[k]);delete D.media[k];renderMedia();changed('Dihapus · klik Simpan perubahan')};
+          c.appendChild(r);c.appendChild(d);s.appendChild(c)}
+        s.hidden=false;
+      }else if(S.edit){
+        var b=el('button','add');b.type='button';b.appendChild(el('span',null,'+ '+label));
+        b.appendChild(el('small',null,s.dataset.kind==='cert'?'Gambar atau PDF':'JPG / PNG'));
+        b.onclick=function(){pick(k,s.dataset.kind)};s.appendChild(b);s.hidden=false;
+      }else if(s.dataset.fallback){s.appendChild(el('div','mono','AR'));s.hidden=false}
+      else{s.hidden=true}
+    });
+    $$('.media').forEach(function(g){g.hidden=!$$('.slot',g).some(function(x){return !x.hidden})});
+    $('#cvSlotWrap').hidden=!S.edit;
+    var cv=D.media.cv;['#cvBtn','#cvBtn2'].forEach(function(q){var a=$(q);if(!a)return;if(cv&&cv.id)setLink(a,cv);else{a.href='/cv.pdf';a.target='_blank';a.rel='noopener'}});
+  }
+  var picker=$('#picker');
+  function pick(k,kind){S.pickKey=k;picker.accept=kind==='cert'?'image/*,application/pdf':'image/*';picker.value='';picker.click()}
+  picker.addEventListener('change',function(){var f=picker.files&&picker.files[0];if(!f||!S.pickKey)return;var k=S.pickKey;
+    if(k==='cv'&&f.type!=='application/pdf'){flash('CV harus file PDF.');return}
+    setBar('Mengunggah '+f.name+' …');
+    upload(f).then(function(m){if(!m)return;trash(D.media[k]);D.media[k]=m;renderMedia();changed(k==='cv'?'CV baru siap · klik Simpan perubahan':'Foto siap · klik Simpan perubahan')})});
+  function shrink(file){
+    return new Promise(function(res){
+      if(!/^image\/(jpeg|png|webp)$/.test(file.type)){res(file);return}
+      var u=URL.createObjectURL(file),img=new Image();
+      img.onload=function(){var max=1800,sc=Math.min(1,max/Math.max(img.width,img.height));
+        if(sc===1&&file.size<1500000){URL.revokeObjectURL(u);res(file);return}
+        var c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+        var ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);
+        c.toBlob(function(bl){res(bl?new File([bl],file.name.replace(/\.\w+$/,'')+'.jpg',{type:'image/jpeg'}):file)},'image/jpeg',0.85)};
+      img.onerror=function(){URL.revokeObjectURL(u);res(file)};img.src=u;
+    });
+  }
+  async function api(path,opts){
+    opts=opts||{};opts.headers=opts.headers||{};if(S.token)opts.headers['authorization']='Bearer '+S.token;
+    var ctl=new AbortController(),tm=setTimeout(function(){ctl.abort()},25000);opts.signal=ctl.signal;var res;
+    try{res=await fetch('/api/'+path,opts)}catch(e){throw new Error(e.name==='AbortError'?'Server tidak merespons. Coba lagi sebentar.':'Koneksi gagal. Cek internet kamu.')}finally{clearTimeout(tm)}
+    var body={};try{body=await res.json()}catch(e){}
+    if(res.status===401&&path!=='login'){S.token=null;try{sessionStorage.removeItem('pf-token')}catch(e){}openPin('login');throw new Error(body.error||'Sesi habis, masukkan PIN lagi.')}
+    if(!res.ok)throw new Error(body.error||('Gagal ('+res.status+')'));
+    return body;
+  }
+  async function upload(file){
+    try{
+      var f=await shrink(file);
+      if(f.size>4400000){flash('File maksimal 4,4 MB.');return null}
+      var type=f.type||'application/octet-stream';
+      var r=await api('file',{method:'POST',headers:{'content-type':type,'x-file-name':encodeURIComponent(f.name||'file')},body:f});
+      return {id:r.id,type:r.type,name:r.name};
+    }catch(e){flash('Gagal mengunggah: '+e.message);return null}
+  }
+
+  /* ---------- editable text ---------- */
+  var ORIG={};
+  var CHEV='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>';
+  function initials(t){return String(t||'').replace(/[^A-Za-z0-9 ]/g,' ').split(/\s+/).filter(Boolean).slice(0,3).map(function(w){return w[0].toUpperCase()}).join('')||'•'}
+  function keyItem(it,id){
+    var rt=it.querySelector('.rt');if(rt)rt.dataset.edit=id+':rt';
+    var tg=it.querySelector('.tag');if(tg)tg.dataset.edit=id+':tag';
+    var co=it.querySelector('.co');if(co)co.dataset.edit=id+':co';
+    var dt=it.querySelector('.dt');
+    if(dt&&dt.firstChild&&dt.firstChild.nodeType===3){var sp=el('span',null,dt.firstChild.textContent);dt.replaceChild(sp,dt.firstChild)}
+    if(dt&&dt.firstElementChild&&dt.firstElementChild.tagName==='SPAN')dt.firstElementChild.dataset.edit=id+':dt';
+    var du=it.querySelector('.dt small');if(du)du.dataset.edit=id+':dur';
+    $$('.inner li',it).forEach(function(li,i){li.dataset.edit=id+':li'+i});
+  }
+  function autoKeys(){
+    $$('.item[data-id]').forEach(function(it){keyItem(it,it.dataset.id);
+      var inner=it.querySelector('.inner');var tb=el('div','itools');var b=el('button','ibtn hide','Sembunyikan');b.type='button';
+      b.onclick=function(){var i=D.hidden.indexOf(it.dataset.id);if(i>=0)D.hidden.splice(i,1);else D.hidden.push(it.dataset.id);applyText();changed()};
+      tb.appendChild(b);inner.insertBefore(tb,inner.firstChild)});
+    $$('#highlights .hl article').forEach(function(a,i){['b','h3','p'].forEach(function(t){var e=a.querySelector(t);if(e)e.dataset.edit='hl'+i+':'+t})});
+    $$('#competencies .cp article').forEach(function(a,i){['h3','p'].forEach(function(t){var e=a.querySelector(t);if(e)e.dataset.edit='cp'+i+':'+t});$$('li',a).forEach(function(li,j){li.dataset.edit='cp'+i+':li'+j})});
+    $$('#edu-grid .card[data-fixed]').forEach(function(c,i){[['.co','co'],['h3','h3'],['.dt','dt'],[':scope > p','p']].forEach(function(q){var e=c.querySelector(q[0]);if(e)e.dataset.edit='edu'+i+':'+q[1]})});
+    var sb=$('.school b'),ss=$('.school span');if(sb)sb.dataset.edit='school:b';if(ss)ss.dataset.edit='school:s';
+    $$('.sk>div[data-group]').forEach(function(g){var gk=g.dataset.group;$$('li',g).forEach(function(li,i){li.dataset.edit='sk:'+gk+':'+i});
+      var inp=el('input','addsk');inp.placeholder='+ tambah skill, lalu Enter';inp.maxLength=60;inp.setAttribute('aria-label','Tambah skill');
+      inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();var v=inp.value.trim();if(!v)return;inp.value='';(D.skills[gk]=D.skills[gk]||[]).push(v.slice(0,60));renderSkills();changed()}});
+      g.appendChild(inp)});
+    $$('[data-edit]').forEach(function(e){if(!(e.dataset.edit in ORIG))ORIG[e.dataset.edit]=e.textContent.trim()});
+  }
+  function applyText(){
+    var T=D.text;
+    $$('[data-edit]').forEach(function(e){var k=e.dataset.edit;if(document.activeElement===e)return;
+      var v=T[k];
+      if(typeof v==='string'){if(e.textContent!==v)e.textContent=v;e.dataset.ov='1'}
+      else if(e.dataset.ov){e.textContent=ORIG[k]!=null?ORIG[k]:'';delete e.dataset.ov}
+      if(k==='email'){var a=e.closest('a');if(a)a.href='mailto:'+e.textContent.trim()}
+      if(k==='linkedin'){var a2=e.closest('a'),t=e.textContent.trim().replace(/^https?:\/\//i,'');if(a2&&/^[\w.-]*linkedin\.com\/\S*$/i.test(t))a2.href='https://'+t}
+      if(/:tag$/.test(k))e.hidden=!e.textContent.trim()&&!S.edit;
+    });
+    $$('.item[data-id]').forEach(function(it){var h=D.hidden.indexOf(it.dataset.id)>=0;it.classList.toggle('isHidden',h);it.hidden=h&&!S.edit;var b=it.querySelector('.ibtn.hide');if(b)b.textContent=h?'Tampilkan lagi':'Sembunyikan'});
+  }
+  function setEditable(on){$$('[data-edit]').forEach(function(e){if(on){try{e.contentEditable='plaintext-only'}catch(x){e.contentEditable='true'}}else e.removeAttribute('contenteditable')})}
+  document.addEventListener('focusout',function(e){var t=e.target;if(!S.edit||!t.dataset||!t.dataset.edit)return;
+    var k=t.dataset.edit,v=t.textContent.replace(/\s+/g,' ').trim(),cur=D.text[k];
+    if(!v||v===ORIG[k]){if(cur===undefined){if(!v){t.textContent=ORIG[k]||''}return}delete D.text[k]}else{if(cur===v)return;D.text[k]=v.slice(0,1500)}
+    applyText();changed()});
+  document.addEventListener('keydown',function(e){var t=e.target;if(S.edit&&t.dataset&&t.dataset.edit){if(e.key==='Enter'){e.preventDefault();t.blur()}if(e.key===' ')e.stopPropagation()}},true);
+  document.addEventListener('paste',function(e){var t=e.target;if(!S.edit||!t.dataset||!t.dataset.edit)return;e.preventDefault();var txt=(e.clipboardData||window.clipboardData).getData('text');document.execCommand('insertText',false,txt.replace(/\s+/g,' '))});
+
+  /* ---------- skills ---------- */
+  function renderSkills(){
+    $$('.sk li.extra').forEach(function(n){n.remove()});
+    $$('.sk>div[data-group]').forEach(function(g){var ul=g.querySelector('ul'),gk=g.dataset.group,arr=D.skills[gk]||[];
+      arr.forEach(function(v,i){var li=el('li','extra');li.appendChild(el('span',null,v));var x=el('button','ibtn','×');x.type='button';x.setAttribute('aria-label','Hapus skill '+v);
+        x.onclick=function(){arr.splice(i,1);renderSkills();changed()};li.appendChild(x);ul.appendChild(li)})});
+  }
+
+  /* ---------- custom experiences & certifications ---------- */
+  function slotEl(key,kind,label){var d=el('div','slot');d.dataset.key=key;d.dataset.kind=kind;d.dataset.label=label;d.hidden=true;return d}
+  function armDelete(btn,label,fn){btn.onclick=function(){if(btn.dataset.armed!=='1'){btn.dataset.armed='1';btn.textContent='Klik lagi untuk menghapus';setTimeout(function(){btn.dataset.armed='';btn.textContent=label},3000);return}fn()}}
+  function dropMedia(keys){keys.forEach(function(k){trash(D.media[k]);delete D.media[k]})}
+  function dropText(prefix){Object.keys(D.text).forEach(function(k){if(k.indexOf(prefix)===0)delete D.text[k]})}
+  function renderExps(){
+    $$('.item[data-x]').forEach(function(n){n.remove()});
+    var map={business:'#acc-business',other:'#acc-other',org:'#acc-org'};
+    D.exps.forEach(function(x){
+      var acc=$(map[x.section]||'#acc-business');if(!acc)return;var id='x-'+x.id,pre='x:'+x.id;
+      var it=el('div','item');it.dataset.x=x.id;
+      var hd=el('div','hd');hd.setAttribute('role','button');hd.tabIndex=0;hd.setAttribute('aria-expanded','false');
+      hd.appendChild(el('span','logo',initials(x.company)));
+      var mid=el('span'),h3=el('h3');h3.appendChild(el('span','rt',x.role||''));h3.appendChild(document.createTextNode(' '));h3.appendChild(el('span','tag',x.tag||''));mid.appendChild(h3);mid.appendChild(el('div','co',x.company||''));hd.appendChild(mid);
+      var dt=el('span','dt');dt.appendChild(el('span',null,x.period||''));dt.appendChild(el('small',null,x.dur||''));hd.appendChild(dt);
+      var ch=el('span','chev');ch.innerHTML=CHEV;hd.appendChild(ch);it.appendChild(hd);
+      var pn=el('div','panel'),w=el('div'),inner=el('div','inner');
+      var tb=el('div','itools'),del=el('button','ibtn danger','Hapus pengalaman');del.type='button';
+      armDelete(del,'Hapus pengalaman',function(){D.exps=D.exps.filter(function(e){return e.id!==x.id});dropMedia([id+'-1',id+'-2',id+'-cert']);dropText(pre+':');renderExps();changed('Pengalaman dihapus · klik Simpan perubahan')});
+      tb.appendChild(del);inner.appendChild(tb);
+      var ul=el('ul');(x.bullets||[]).forEach(function(b){ul.appendChild(el('li',null,b))});inner.appendChild(ul);
+      var md=el('div','media');md.hidden=true;md.appendChild(slotEl(id+'-1','photo','Photo 1'));md.appendChild(slotEl(id+'-2','photo','Photo 2'));md.appendChild(slotEl(id+'-cert','cert','Certificate'));inner.appendChild(md);
+      w.appendChild(inner);pn.appendChild(w);it.appendChild(pn);
+      if(S.edit){it.classList.add('open');hd.setAttribute('aria-expanded','true')}
+      acc.insertBefore(it,acc.firstChild);
+      keyItem(it,pre);
+      ORIG[pre+':rt']=x.role||'';ORIG[pre+':tag']=x.tag||'';ORIG[pre+':co']=x.company||'';ORIG[pre+':dt']=x.period||'';ORIG[pre+':dur']=x.dur||'';
+      $$('li',ul).forEach(function(li,i){ORIG[pre+':li'+i]=li.textContent});
+    });
+    afterDynamic();
+  }
+  function renderCerts(){
+    $$('.card[data-c]').forEach(function(n){n.remove()});
+    var grid=$('#edu-grid');
+    D.certs.forEach(function(x){
+      var id='c-'+x.id,pre='c:'+x.id,c=el('article','card');c.dataset.c=x.id;
+      var lb2=el('div','lb');lb2.appendChild(el('span','logo',initials(x.issuer)));var co=el('div','co',x.issuer||'');co.dataset.edit=pre+':co';lb2.appendChild(co);c.appendChild(lb2);
+      var h=el('h3',null,x.name||'');h.dataset.edit=pre+':h3';c.appendChild(h);
+      var dt=el('div','dt',x.date||'');dt.dataset.edit=pre+':dt';c.appendChild(dt);
+      var p=el('p',null,x.desc||'');p.dataset.edit=pre+':p';c.appendChild(p);
+      ORIG[pre+':co']=x.issuer||'';ORIG[pre+':h3']=x.name||'';ORIG[pre+':dt']=x.date||'';ORIG[pre+':p']=x.desc||'';
+      var md=el('div','media');md.hidden=true;md.appendChild(slotEl(id+'-cert','cert','Certificate'));md.appendChild(slotEl(id+'-1','photo','Photo'));c.appendChild(md);
+      var tb=el('div','itools'),del=el('button','ibtn danger','Hapus sertifikasi');del.type='button';
+      armDelete(del,'Hapus sertifikasi',function(){D.certs=D.certs.filter(function(e){return e.id!==x.id});dropMedia([id+'-cert',id+'-1']);dropText(pre+':');renderCerts();changed('Sertifikasi dihapus')});
+      tb.appendChild(del);c.appendChild(tb);grid.appendChild(c);
+    });
+    afterDynamic();
+  }
+  function afterDynamic(){applyText();renderMedia();if(S.edit)setEditable(true)}
+
+  /* ---------- projects ---------- */
+  function renderProjects(){
+    var g=$('#pjGrid');g.textContent='';
+    D.projects.forEach(function(p){
+      var c=el('article','pj');c.appendChild(el('h3',null,p.title||'Untitled project'));
+      if(p.tools&&p.tools.length){var t=el('div','tools');p.tools.forEach(function(x){t.appendChild(el('span',null,x))});c.appendChild(t)}
+      if(p.desc)c.appendChild(el('p',null,p.desc));
+      var a=el('div','acts');
+      if(isHttps(p.link)){var l=el('a',null,'Open project ↗');l.href=p.link;l.target='_blank';l.rel='noopener';a.appendChild(l)}
+      if(p.file&&p.file.id){var f=el('a',null,isImg(p.file)?'View file':'Download file');setLink(f,p.file);f.title=p.file.name||'';a.appendChild(f)}
+      c.appendChild(a);
+      if(S.edit){var d=el('button','del','Hapus proyek');d.type='button';armDelete(d,'Hapus proyek',function(){trash(p.file);D.projects=D.projects.filter(function(x){return x.id!==p.id});renderProjects();changed('Proyek dihapus · klik Simpan perubahan')});c.appendChild(d)}
+      g.appendChild(c);
+    });
+    $('#pjEmpty').hidden=D.projects.length>0;
+    var show=D.projects.length>0||S.edit;$('#projects').hidden=!show;$('#navProjects').hidden=!show;
+  }
+
+  /* ---------- forms ---------- */
+  function bindForm(fid,mid,build){
+    var f=$(fid);
+    f.addEventListener('submit',async function(e){e.preventDefault();var m=$(mid);var rec=await build(m);if(!rec)return;f.reset();m.textContent='Ditambahkan · klik Simpan perubahan';changed()});
+  }
+  bindForm('#pform','#pMsg',async function(m){
+    var title=$('#pTitle').value.trim(),link=$('#pLink').value.trim(),file=$('#pFile').files[0];
+    if(!title){m.textContent='Judul proyek wajib diisi.';return null}
+    if(link&&!isHttps(link)){m.textContent='Link harus diawali https://';return null}
+    var rec={id:uid(),title:title.slice(0,120),desc:$('#pDesc').value.trim().slice(0,600),link:link,tools:$('#pTools').value.split(',').map(function(s){return s.trim()}).filter(Boolean).slice(0,8)};
+    if(file){if(file.size>4400000){m.textContent='File maks 4,4 MB. Untuk file besar, unggah ke Google Drive lalu tempel link-nya.';return null}m.textContent='Mengunggah file…';var up=await upload(file);if(!up){m.textContent='Gagal mengunggah file.';return null}rec.file=up}
+    D.projects.unshift(rec);renderProjects();return rec});
+  bindForm('#xform','#xMsg',async function(m){
+    var r=$('#xRole').value.trim(),c=$('#xCompany').value.trim();if(!r||!c){m.textContent='Posisi dan perusahaan wajib diisi.';return null}
+    var rec={id:uid(),section:$('#xSection').value,role:r.slice(0,100),company:c.slice(0,100),tag:$('#xTag').value.trim().slice(0,30),period:$('#xPeriod').value.trim().slice(0,40),dur:$('#xDur').value.trim().slice(0,20),
+      bullets:$('#xBullets').value.split('\n').map(function(x){return x.trim()}).filter(Boolean).slice(0,10).map(function(x){return x.slice(0,300)})};
+    D.exps.push(rec);renderExps();return rec});
+  bindForm('#cform','#cMsg',async function(m){
+    var n=$('#cName').value.trim(),i=$('#cIssuer').value.trim();if(!n||!i){m.textContent='Nama dan penerbit wajib diisi.';return null}
+    var rec={id:uid(),name:n.slice(0,120),issuer:i.slice(0,100),date:$('#cDate').value.trim().slice(0,60),desc:$('#cDesc').value.trim().slice(0,500)};
+    D.certs.push(rec);renderCerts();return rec});
+
+  /* ---------- PIN, edit mode, save ---------- */
+  var modal=$('#pinModal');
+  function openPin(){$('#pinMsg').textContent='';$('#pinInput').value='';modal.hidden=false;setTimeout(function(){$('#pinInput').focus()},30)}
+  function closePin(){modal.hidden=true}
+  $('#pinCancel').onclick=closePin;
+  modal.addEventListener('click',function(e){if(e.target===modal)closePin()});
+  $('#pinForm').addEventListener('submit',async function(e){
+    e.preventDefault();var v=$('#pinInput').value.trim(),msg=$('#pinMsg');
+    if(!/^\d{6}$/.test(v)){msg.textContent='PIN harus 6 digit angka.';return}
+    msg.textContent='Memeriksa…';
+    try{var r=await api('login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({pin:v})});
+      S.token=r.token;try{sessionStorage.setItem('pf-token',r.token)}catch(x){}closePin();if(!S.unlocked)unlock()}
+    catch(err){msg.textContent=err.message;$('#pinInput').select()}
+  });
+  function unlock(){S.unlocked=true;$('#tbLock').hidden=true;['#tbEdit','#tbSave','#tbCv'].forEach(function(q){$(q).hidden=false});setEdit(true)}
+  function setEdit(on){
+    S.edit=on;document.body.classList.toggle('editing',on);$('#tbEdit').textContent=on?'Pratinjau':'Edit';
+    if(on)$$('.item').forEach(function(it){it.classList.add('open');it.querySelector('.hd').setAttribute('aria-expanded','true')});
+    setEditable(on);applyText();renderMedia();renderProjects();renderSkills();
+  }
+  $('#tbEdit').onclick=function(){setEdit(!S.edit)};
+  $('#tbCv').onclick=function(){S.pickKey='cv';picker.accept='application/pdf';picker.value='';picker.click()};
+  $('#tbSave').onclick=async function(){
+    if(S.saving)return;if(!S.dirty){flash('Tidak ada perubahan baru.');return}
+    if(document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.edit)document.activeElement.blur();
+    S.saving=true;var btn=$('#tbSave');btn.textContent='Menyimpan…';
+    try{
+      await api('data',{method:'PUT',headers:{'content-type':'application/json'},body:JSON.stringify(D)});
+      S.dirty=false;btn.classList.remove('hot');btn.textContent='Tersimpan ✓';flash('Tersimpan · situs sudah ter-update untuk semua pengunjung');
+      var old=S.trash.splice(0);old.forEach(function(id){api('file?id='+id,{method:'DELETE'}).catch(function(){})});
+    }catch(err){btn.textContent='Simpan perubahan';flash('Gagal menyimpan: '+err.message)}
+    S.saving=false;
+  };
+  $('#tbLock').onclick=function(){if(S.token){unlock()}else openPin()};
+  if(location.hash==='#edit')$('#tbLock').click();
+  window.addEventListener('beforeunload',function(e){if(S.dirty){e.preventDefault();e.returnValue=''}});
+
+  function renderAll(){applyText();renderSkills();renderExps();renderCerts();renderProjects();renderMedia()}
+  autoKeys();renderAll();
+  fetch('/api/data',{cache:'no-store'}).then(function(r){return r.ok?r.json():{}}).then(function(d){if(S.dirty)return;D=d&&typeof d==='object'?d:{};norm();renderAll()}).catch(function(){});
+})();
+</script>
+</body>
+</html>
