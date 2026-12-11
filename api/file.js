@@ -4,7 +4,7 @@ import { json, authed, NO_AUTH, fail } from "./_lib.js";
 const MAX = 4_400_000;
 const SAFE = /^(image\/(jpeg|png|webp|gif)|application\/pdf|text\/csv|application\/vnd\.ms-excel|application\/vnd\.openxmlformats-officedocument\.[\w.]+)$/;
 const clean = (s) => String(s || "file").replace(/[^\w.\- ()]/g, "_").slice(0, 100) || "file";
-export default async function handler(req) {
+async function handler(req) {
   const q = new URL(req.url).searchParams;
   const id = q.get("id") || "";
   try {
@@ -39,3 +39,4 @@ export default async function handler(req) {
     return json({ error: "Method not allowed" }, 405);
   } catch (e) { return fail(e); }
 }
+export default { fetch: handler };

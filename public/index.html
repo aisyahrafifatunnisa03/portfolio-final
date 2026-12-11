@@ -558,7 +558,9 @@ body:not(.editing) .ibtn,body:not(.editing) .itools,body:not(.editing) .addsk{di
   }
   async function api(path,opts){
     opts=opts||{};opts.headers=opts.headers||{};if(S.token)opts.headers['authorization']='Bearer '+S.token;
-    var res=await fetch('/api/'+path,opts),body={};try{body=await res.json()}catch(e){}
+    var ctl=new AbortController(),tm=setTimeout(function(){ctl.abort()},25000);opts.signal=ctl.signal;var res;
+    try{res=await fetch('/api/'+path,opts)}catch(e){throw new Error(e.name==='AbortError'?'Server tidak merespons. Coba lagi sebentar.':'Koneksi gagal. Cek internet kamu.')}finally{clearTimeout(tm)}
+    var body={};try{body=await res.json()}catch(e){}
     if(res.status===401&&path!=='login'){S.token=null;try{sessionStorage.removeItem('pf-token')}catch(e){}openPin('login');throw new Error(body.error||'Sesi habis, masukkan PIN lagi.')}
     if(!res.ok)throw new Error(body.error||('Gagal ('+res.status+')'));
     return body;
